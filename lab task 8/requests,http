@@ -1,0 +1,23 @@
+
+### Get all posts
+GET http://localhost:3000/posts
+
+
+### Create a post
+POST http://localhost:3000/posts
+Content-Type: application/json
+
+{
+    "name": "Hello",
+    "content": "I am making a REST API"
+}
+
+
+### Get all posts
+GET http://localhost:3000/posts
+
+### Get post with ID 1
+GET http://localhost:3000/posts/1
+
+### Get post with ID 100
+GET http://localhost:3000/posts/100
